@@ -54,6 +54,11 @@ A Streamlit-based educational demonstration of a pension Life Certificate workfl
 |---|
 <img width="1582" height="732" alt="AI_pension_chatbot" src="https://github.com/user-attachments/assets/79bf7939-52c6-4c3a-9b75-07a545904898" />
 
+| Rejection Mail Recived with why Rejected Reason |
+|---|
+
+<img width="720" height="1326" alt="Mail_for_mismatch_PPO" src="https://github.com/user-attachments/assets/61f65032-de80-46f7-afdc-8dc61f404e20" />
+
 
 ---
 
